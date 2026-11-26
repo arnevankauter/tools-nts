@@ -1,0 +1,91 @@
+.nts-playhead {
+  position: fixed;
+  width: 18px;
+  z-index: 30;
+  pointer-events: none;
+}
+
+.nts-playhead[hidden] {
+  display: none !important;
+}
+
+.nts-playhead__rail,
+.nts-playhead__played {
+  position: absolute;
+  left: 12px;
+  width: 1px;
+  pointer-events: none;
+}
+
+.nts-playhead__rail {
+  top: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.28);
+}
+
+.nts-playhead:hover .nts-playhead__rail {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.nts-playhead__played {
+  top: 0;
+  height: 0;
+  background: #fff;
+}
+
+.nts-playhead__tick {
+  position: absolute;
+  left: 10px;
+  width: 5px;
+  height: 1px;
+  margin-top: -0.5px;
+  background: rgba(255, 255, 255, 0.72);
+  pointer-events: none;
+}
+
+.nts-playhead__tick--estimate {
+  left: 11px;
+  width: 3px;
+  background: rgba(255, 255, 255, 0.32);
+}
+
+.nts-playhead__head {
+  position: absolute;
+  left: 9px;
+  top: 0;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 0 2px #000;
+  pointer-events: none;
+}
+
+.nts-playhead__hit {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 18px;
+  pointer-events: auto;
+  cursor: pointer;
+  touch-action: none;
+  background: transparent;
+}
+
+.nts-playhead__hit:focus {
+  outline: none;
+}
+
+.nts-playhead__hit:focus-visible {
+  outline: 1px solid rgba(255, 255, 255, 0.85);
+  outline-offset: 1px;
+}
+
+.tracklist .track.nts-playhead-current {
+  background-color: rgba(76, 76, 76, 0.24);
+}
+
+.tracklist .track.nts-playhead-current .track__timestamp {
+  opacity: 1;
+}

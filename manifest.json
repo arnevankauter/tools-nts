@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "NTS Playhead",
+  "version": "1.0.0",
+  "description": "Een tijdlijn naast de tracklist op NTS, die volgt welk nummer er speelt.",
+  "icons": {
+    "128": "icon128.png"
+  },
+  "host_permissions": [
+    "https://www.nts.live/*",
+    "https://nts.live/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.nts.live/*",
+        "https://nts.live/*"
+      ],
+      "js": ["timeline.js", "content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
